@@ -8,6 +8,10 @@ ENTRY = (
     "and the checks are beautiful."
 )
 
+assert len(ENTRY) <= 140 and not ENTRY.endswith("\n"), (
+    "entry must fit 140 chars with no trailing newline"
+)
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
